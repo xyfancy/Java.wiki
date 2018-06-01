@@ -43,7 +43,7 @@
 * [3.13 String连接操作符](https://github.com/xyfancy/Java/wiki/3.13-String%E8%BF%9E%E6%8E%A5%E6%93%8D%E4%BD%9C%E7%AC%A6)
 * [3.14 类型转换操作符](https://github.com/xyfancy/Java/wiki/3.14-%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2%E6%93%8D%E4%BD%9C%E7%AC%A6)
 * [3.15 操作符--总结](https://github.com/xyfancy/Java/wiki/3.15-%E6%93%8D%E4%BD%9C%E7%AC%A6--%E6%80%BB%E7%BB%93)
-* [3.16 操作符--练习](https://github.com/xyfancy/Java/wiki/%E6%93%8D%E4%BD%9C%E7%AC%A6--%E7%BB%83%E4%B9%A0)
+* [3.16 操作符--练习](https://github.com/xyfancy/Java/wiki/3.16-%E6%93%8D%E4%BD%9C%E7%AC%A6%E7%BB%83%E4%B9%A0)
 
 
 
