@@ -1,6 +1,6 @@
 # JAVA学习
 ## 首页
-* [HOME](https://github.com/Jxyfancy/Java/wiki/HOME)
+* [HOME](https://github.com/xyfancy/Java/wiki/HOME)
 ## 一.对象导论
 * [1.1 抽象过程](https://github.com/xyfancy/Java/wiki/1.1-%E6%8A%BD%E8%B1%A1%E8%BF%87%E7%A8%8B)
 * [1.2 对象都有接口](https://github.com/xyfancy/Java/wiki/1.2-%E5%AF%B9%E8%B1%A1%E9%83%BD%E6%9C%89%E6%8E%A5%E5%8F%A3)
